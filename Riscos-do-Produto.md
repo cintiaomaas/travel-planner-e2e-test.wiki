@@ -16,6 +16,13 @@ A análise tem como finalidade apoiar a priorização dos testes, concentrando m
 
 O impacto representa a consequência caso o risco se concretize.
 
+| Classificação | Descrição                                                                                               |
+| -----------   | --------------------------------------------------------------------------------------------------------|
+| **Alto**      | Pode impedir o acesso ao produto, comprometer dados, segurança ou uma funcionalidade essencial.         |
+| **Médio**     | Prejudica a experiência ou parte do fluxo, mas existe possibilidade de continuar utilizando o produto.  |
+| **Baixo**     | Causa impacto limitado, geralmente relacionado à experiência ou clareza das informações.                |
+
+
 **Alto**
 
 Pode impedir o acesso ao produto, comprometer dados, segurança ou uma funcionalidade essencial.
