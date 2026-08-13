@@ -3,6 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1> Análise de Riscos de Produto — Cadastro de Usuário</h1><h2>1. Objetivo</h2><p>Identificar e classificar os principais <strong>riscos de produto</strong> relacionados à funcionalidade de cadastro de usuários do <strong>Travel Planner</strong>, considerando tanto os requisitos da User Story quanto funcionalidades diretamente relacionadas ao fluxo.</p><p>A análise tem como finalidade apoiar a priorização dos testes, concentrando maior esforço nos cenários em que uma falha apresenta maior probabilidade ou impacto para o usuário e para o produto.</p><p><strong>User Story relacionada:</strong> Issue #2 — Automatizar cadastro de usuário</p><hr><h2>2. Critérios de classificação</h2><h3>Impacto</h3><p>O impacto representa a consequência caso o risco se concretize.</p>
 Classificação | Descrição
 -- | --
+
 🔴 Alto | Pode impedir o acesso ao produto, comprometer dados, segurança ou uma funcionalidade essencial.
 🟡 Médio | Prejudica a experiência ou parte do fluxo, mas existe possibilidade de continuar utilizando o produto.
 🟢 Baixo | Causa impacto limitado, geralmente relacionado à experiência ou clareza das informações.
