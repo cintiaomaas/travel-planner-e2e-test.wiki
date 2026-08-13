@@ -11,7 +11,7 @@ CT-CHECK | Checklist
 
 <p><strong>Total:</strong> 17 casos de teste.</p><hr><h2>9. Observações</h2><ul><li><p>Os casos devem ser revisados sempre que houver alteração nos critérios de aceite ou nas regras de negócio.</p></li><li><p>Validações nativas do navegador devem ser diferenciadas das mensagens customizadas da aplicação.</p></li><li><p>Os dados apresentados são exemplos e podem ser alterados durante a execução.</p></li><li><p>Casos automatizados podem manter o mesmo identificador do caso manual para facilitar a rastreabilidade.</p></li><li><p>Novos cenários devem seguir o padrão de identificação definido nesta documentação.</p></li></ul><hr><p><strong>Projeto:</strong> Travel Planner<br><strong>Tipo de teste:</strong> Funcional<br><strong>Abordagem:</strong> Casos de teste tradicionais<br><strong>Referência:</strong> ISO/IEC/IEEE 29119-3</p></body></html><!--EndFragment-->
 </body>
-</html># 🧪 Casos de Teste — Travel Planner
+</html>#  Casos de Teste — Travel Planner
 
 ## 1. Objetivo
 
@@ -46,7 +46,7 @@ Os casos de teste utilizam o seguinte padrão:
 
 ---
 
-# 👤 3. Cadastro de Usuário
+#  3. Cadastro de Usuário
 
 **Issue relacionada:** #2
 
@@ -194,7 +194,7 @@ Os casos de teste utilizam o seguinte padrão:
 
 ---
 
-# ✈️ 4. Cadastro de Viagem
+#  4. Cadastro de Viagem
 
 **Issue relacionada:** #9
 
@@ -314,7 +314,7 @@ Os casos de teste utilizam o seguinte padrão:
 
 ---
 
-# 💰 5. Orçamento
+#  5. Orçamento
 
 **Issue relacionada:** #12
 
@@ -373,7 +373,7 @@ Os casos de teste utilizam o seguinte padrão:
 
 ---
 
-# 💳 6. Cadastro de Despesas
+#  6. Cadastro de Despesas
 
 **Issue relacionada:** #13
 
@@ -492,7 +492,7 @@ Os casos de teste utilizam o seguinte padrão:
 
 ---
 
-# ✅ 7. Checklist
+#  7. Checklist
 
 **Issue relacionada:** #14
 
@@ -551,7 +551,7 @@ Os casos de teste utilizam o seguinte padrão:
 
 ---
 
-# 📊 8. Resumo dos Casos de Teste
+#  8. Resumo dos Casos de Teste
 
 | ID            | Cenário                              | Tipo     |
 | ------------- | ------------------------------------ | -------- |
