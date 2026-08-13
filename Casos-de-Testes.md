@@ -4,9 +4,13 @@
 Prefixo e Funcionalidade
 
 CT-USER - Cadastro de usuário
+
 CT-VIAGEM - Cadastro de viagem
+
 CT-ORC - Orçamento
+
 CT-DESP - Despesas
+
 CT-CHECK - Checklist
 
 <p><strong>Total:</strong> 17 casos de teste.</p><hr><h2>9. Observações</h2><ul><li><p>Os casos devem ser revisados sempre que houver alteração nos critérios de aceite ou nas regras de negócio.</p></li><li><p>Validações nativas do navegador devem ser diferenciadas das mensagens customizadas da aplicação.</p></li><li><p>Os dados apresentados são exemplos e podem ser alterados durante a execução.</p></li><li><p>Casos automatizados podem manter o mesmo identificador do caso manual para facilitar a rastreabilidade.</p></li><li><p>Novos cenários devem seguir o padrão de identificação definido nesta documentação.</p></li></ul><hr><p><strong>Projeto:</strong> Travel Planner<br><strong>Tipo de teste:</strong> Funcional<br><strong>Abordagem:</strong> Casos de teste tradicionais<br><strong>Referência:</strong> ISO/IEC/IEEE 29119-3</p></body></html><!--EndFragment-->
