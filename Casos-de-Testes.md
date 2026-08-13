@@ -1,18 +1,14 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1> Casos de Teste — Travel Planner</h1><h2>1. Objetivo</h2><p>Esta documentação apresenta os casos de teste funcionais do <strong>Travel Planner</strong>, elaborados com base nas funcionalidades e critérios de aceite definidos nas issues do projeto.</p><p>Os casos de teste foram estruturados com inspiração na <strong>ISO/IEC/IEEE 29119-3</strong>, contendo:</p><ul><li><p>Identificador do caso de teste;</p></li><li><p>Título;</p></li><li><p>Issue relacionada;</p></li><li><p>Pré-condições;</p></li><li><p>Dados de teste;</p></li><li><p>Ações;</p></li><li><p>Resultado esperado para cada ação;</p></li><li><p>Pós-condições.</p></li></ul><hr><h2>2. Padrão de identificação</h2><p>Os casos de teste utilizam o seguinte padrão:</p><p><code inline="">CT-[FUNCIONALIDADE]-[NÚMERO]</code></p>
-## Prefixo e Funcionalidade
 
-
-CT-USER - Cadastro de usuário
-
-CT-VIAGEM - Cadastro de viagem
-
-CT-ORC - Orçamento
-
-CT-DESP - Despesas
-
-CT-CHECK - Checklist
+| Prefixo     | Funcionalidade      |
+| ----------- | ------------------- |
+| `CT-USER`   | Cadastro de usuário |
+| `CT-VIAGEM` | Cadastro de viagem  |
+| `CT-ORC`    | Orçamento           |
+| `CT-DESP`   | Despesas            |
+| `CT-CHECK`  | Checklist           |
 
 <p><strong>Total:</strong> 17 casos de teste.</p><hr><h2>9. Observações</h2><ul><li><p>Os casos devem ser revisados sempre que houver alteração nos critérios de aceite ou nas regras de negócio.</p></li><li><p>Validações nativas do navegador devem ser diferenciadas das mensagens customizadas da aplicação.</p></li><li><p>Os dados apresentados são exemplos e podem ser alterados durante a execução.</p></li><li><p>Casos automatizados podem manter o mesmo identificador do caso manual para facilitar a rastreabilidade.</p></li><li><p>Novos cenários devem seguir o padrão de identificação definido nesta documentação.</p></li></ul><hr><p><strong>Projeto:</strong> Travel Planner<br><strong>Tipo de teste:</strong> Funcional<br><strong>Abordagem:</strong> Casos de teste tradicionais<br><strong>Referência:</strong> ISO/IEC/IEEE 29119-3</p></body></html><!--EndFragment-->
 </body>
