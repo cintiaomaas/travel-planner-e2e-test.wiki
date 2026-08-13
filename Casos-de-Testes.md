@@ -2,8 +2,8 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1> Casos de Teste — Travel Planner</h1><h2>1. Objetivo</h2><p>Esta documentação apresenta os casos de teste funcionais do <strong>Travel Planner</strong>, elaborados com base nas funcionalidades e critérios de aceite definidos nas issues do projeto.</p><p>Os casos de teste foram estruturados com inspiração na <strong>ISO/IEC/IEEE 29119-3</strong>, contendo:</p><ul><li><p>Identificador do caso de teste;</p></li><li><p>Título;</p></li><li><p>Issue relacionada;</p></li><li><p>Pré-condições;</p></li><li><p>Dados de teste;</p></li><li><p>Ações;</p></li><li><p>Resultado esperado para cada ação;</p></li><li><p>Pós-condições.</p></li></ul><hr><h2>2. Padrão de identificação</h2><p>Os casos de teste utilizam o seguinte padrão:</p><p><code inline="">CT-[FUNCIONALIDADE]-[NÚMERO]</code></p>
 Prefixo | Funcionalidade
--- | --
-CT-USER | Cadastro de usuário
+
+CT-USER --|-- Cadastro de usuário
 CT-VIAGEM | Cadastro de viagem
 CT-ORC | Orçamento
 CT-DESP | Despesas
