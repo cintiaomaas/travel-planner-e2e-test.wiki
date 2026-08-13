@@ -363,6 +363,6 @@ Os riscos devem ser revisados sempre que houver alterações significativas na f
 
 **Produto:** Travel Planner  
 **Funcionalidade:** Cadastro de usuário  
-**User Story:** Issue #2  
+**User Story:** [Issue #2](https://github.com/cintiaomaas/travel-planner/issues/2)  
 **Tipo de análise:** Riscos de Produto  
 **Quantidade de riscos identificados:** 10
