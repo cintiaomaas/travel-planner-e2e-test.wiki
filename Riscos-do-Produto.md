@@ -23,18 +23,6 @@ O impacto representa a consequência caso o risco se concretize.
 | **Baixo**     | Causa impacto limitado, geralmente relacionado à experiência ou clareza das informações.                |
 
 
-**Alto**
-
-Pode impedir o acesso ao produto, comprometer dados, segurança ou uma funcionalidade essencial.
-
-**Médio**
-
-Prejudica a experiência ou parte do fluxo, mas existe possibilidade de continuar utilizando o produto.
-
-**Baixo**
-
-Causa impacto limitado, geralmente relacionado à experiência ou clareza das informações.
-
 ### Fatores considerados para o Impacto
 
 - **Importância para o usuário: Alta** — O cadastro é necessário para que um novo usuário tenha acesso às funcionalidades do Travel Planner.
