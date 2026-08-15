@@ -165,7 +165,3 @@ Além de bugs encontrados pela automação, também são registrados problemas i
 * ⚙️ [[GitHub Actions](https://github.com/cintiaomaas/travel-planner-e2e-test/actions)](https://github.com/cintiaomaas/travel-planner-e2e-test/actions)
 
 ---
-
-## 👩‍💻 Sobre o projeto
-
-Este projeto foi desenvolvido com foco na aplicação prática de diferentes atividades realizadas durante um processo de qualidade de software, desde o planejamento e documentação dos testes até a automação, execução contínua, análise de riscos e registro de defeitos.
