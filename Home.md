@@ -147,21 +147,5 @@ Após as execuções são geradas evidências e relatórios do Playwright conten
 
 ---
 
-## 🐛 Bugs e melhorias
 
-Os defeitos encontrados durante os testes são registrados através das **Issues do GitHub**.
 
-➡️ [[Visualizar Issues](https://github.com/cintiaomaas/travel-planner-e2e-test/issues)](https://github.com/cintiaomaas/travel-planner-e2e-test/issues)
-
-Além de bugs encontrados pela automação, também são registrados problemas identificados através de testes manuais e oportunidades de melhoria do produto.
-
----
-
-## 🔗 Links importantes
-
-* 🖥️ [[Aplicação Travel Planner](https://meu-travel-planner.vercel.app/)](https://meu-travel-planner.vercel.app/)
-* 🤖 [[Repositório de Testes E2E](https://github.com/cintiaomaas/travel-planner-e2e-test)](https://github.com/cintiaomaas/travel-planner-e2e-test)
-* 🐛 [[Issues / Bugs encontrados](https://github.com/cintiaomaas/travel-planner-e2e-test/issues)](https://github.com/cintiaomaas/travel-planner-e2e-test/issues)
-* ⚙️ [[GitHub Actions](https://github.com/cintiaomaas/travel-planner-e2e-test/actions)](https://github.com/cintiaomaas/travel-planner-e2e-test/actions)
-
----
