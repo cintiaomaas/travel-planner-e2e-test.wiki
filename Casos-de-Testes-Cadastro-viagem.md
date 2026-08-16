@@ -1,7 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><h1 data-pm-slice="1 1 []"><span>Caso de Teste — Validação de campos inválidos no cadastro de viagem</span></h1><h2><span>Identificação</span></h2>
-Campo | Informação
+
+|Campo                  | Informação                                                              |
 |---------------------- | ------------------------------------------------------------------------|
 |ID                     | CT-VIAGEM-NEG-001                                                       |
 |Título                 | Validar mensagens para campos vazios ou inválidos no cadastro de viagem |
