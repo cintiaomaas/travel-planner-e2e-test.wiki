@@ -1,4 +1,4 @@
-# 🧪 Travel Planner — Testes E2E
+#  Travel Planner — Testes E2E
 
 Bem-vindo à documentação de testes do **Travel Planner**.
 
@@ -8,7 +8,7 @@ A automação Web foi desenvolvida utilizando **Playwright** e executada no **Go
 
 ---
 
-## 🎯 Objetivo do projeto
+##  Objetivo do projeto
 
 Garantir a qualidade das principais funcionalidades da aplicação Travel Planner, utilizando diferentes estratégias de teste para identificar falhas, validar regras de negócio e reduzir riscos do produto.
 
@@ -25,7 +25,7 @@ O projeto contempla:
 
 ---
 
-## 🛠 Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 | Tecnologia | Utilização |
 |---|---|
@@ -39,25 +39,25 @@ O projeto contempla:
 
 ---
 
-## 📚 Documentação de testes
+##  Documentação de testes
 
 A Wiki concentra os principais artefatos produzidos durante o processo de qualidade.
 
-### 📋 [Casos de Testes](Casos-de-Testes)
+###  [Casos de Testes](Casos-de-Testes)
 
 Documentação dos cenários utilizados para validar as funcionalidades da aplicação, contendo pré-condições, ações, resultados esperados e pós-condições.
 
-### 🐞 [Check List de Defeitos Baseado no Histórico](Check-List-de-Defeitos-Baseado-no-Histórico)
+###  [Check List de Defeitos Baseado no Histórico](Check-List-de-Defeitos-Baseado-no-Histórico)
 
 Checklist criado a partir dos defeitos encontrados durante as execuções, auxiliando principalmente nos testes exploratórios e de regressão.
 
-### ⚠️ [Riscos do Produto](Riscos-do-Produto)
+###  [Riscos do Produto](Riscos-do-Produto)
 
 Levantamento dos principais riscos identificados na aplicação, considerando regras de negócio, comportamento do sistema e histórico de defeitos.
 
 ---
 
-## 🤖 Automação E2E
+##  Automação E2E
 
 Os testes automatizados estão organizados utilizando uma estrutura com separação entre:
 
@@ -78,7 +78,7 @@ A camada `pages` centraliza as interações com a interface, enquanto `helpers` 
 
 ---
 
-## ▶️ Executando os testes
+##  Executando os testes
 
 Para executar toda a suíte:
 
@@ -108,7 +108,7 @@ Para informações completas de configuração e execução, consulte o [README 
 
 ---
 
-## 🔄 Integração Contínua
+##  Integração Contínua
 
 Os testes também são executados através do **GitHub Actions**.
 
@@ -123,17 +123,17 @@ Após as execuções são geradas evidências e relatórios do Playwright conten
 
 ---
 
-## 🐛 Bugs e melhorias
+##  Bugs e melhorias
 
 Os defeitos encontrados durante os testes são registrados através das **Issues do GitHub**.
 
-➡️ [Visualizar Issues](https://github.com/cintiaomaas/travel-planner-e2e-test/issues)
+ [Visualizar Issues](https://github.com/cintiaomaas/travel-planner-e2e-test/issues)
 
 Além de bugs encontrados pela automação, também são registrados problemas identificados através de testes manuais e oportunidades de melhoria do produto.
 
 ---
 
-## 🔗 Links importantes
+##  Links importantes
 
 - 🖥️ [Aplicação Travel Planner](https://meu-travel-planner.vercel.app/)
 - 🤖 [Repositório de Testes E2E](https://github.com/cintiaomaas/travel-planner-e2e-test)
